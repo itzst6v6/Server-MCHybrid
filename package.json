@@ -1,0 +1,13 @@
+{
+  "name": "mchybrid-node-server",
+  "version": "1.0.0",
+  "description": "Node.js port of the MCHybrid server for Vercel.",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "@vercel/kv": "^1.0.1",
+    "ws": "^8.14.2"
+  }
+}
